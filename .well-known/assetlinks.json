@@ -5,4 +5,11 @@
     "package_name": "com.chesserious.app",
     "sha256_cert_fingerprints": ["0B:11:F9:93:AE:A1:77:16:7D:59:43:BC:C7:6E:1D:87:BF:45:DF:57:E3:77:68:AB:AC:09:AE:8E:99:0D:7D:46"]
   }
+},{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.reptile.app",
+    "sha256_cert_fingerprints": ["FD:BE:B8:E5:42:F8:98:09:0B:52:A0:74:1D:21:E4:5A:CF:29:05:83:D3:A5:38:96:0C:DE:DB:25:78:3F:75:61"]
+  }
 }]
